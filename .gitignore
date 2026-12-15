@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+__pycache__/
+*.pyc
+.venv/
+agent/dist/
+agent/build/
+*.spec
+ml/data/
+ml/models/
+.DS_Store

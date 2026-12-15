@@ -1,0 +1,20 @@
+{
+  "name": "labtwin-workspace",
+  "private": true,
+  "description": "Repository-level tooling: linting for the backend, frontend and tests.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint . && ruff check agent ml tests",
+    "lint:fix": "eslint . --fix && ruff check agent ml tests --fix",
+    "format": "prettier --write \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx,css}\" \"frontend/*.js\" \"tests/**/*.js\" \"*.js\" && ruff format agent ml tests",
+    "format:check": "prettier --check \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx,css}\" \"frontend/*.js\" \"tests/**/*.js\" \"*.js\" && ruff format --check agent ml tests"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2"
+  }
+}
